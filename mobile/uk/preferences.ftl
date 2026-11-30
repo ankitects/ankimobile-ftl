@@ -64,8 +64,17 @@ preferences-normal = Звичайний
 preferences-notifications = Повідомлення
 preferences-notifications-alert-time = Час сповіщення
 preferences-notifications-alert-when-due = Термін сповіщення
-preferences-notifications-app-icon-shows-due-count = Іконка програми показує належний підрахунок
-preferences-notifications-settings-app-enable-notifications = Перейдіть у програму налаштувань iOS, знайдіть розділ Anki та ввімкніть сповіщення, значки та попередження.
+# Master switch in Preferences → Notifications for the home-screen due-count badge
+preferences-notifications-app-icon-shows-due-count = Показувати значок очікуваних пригадувань
+# Section header in Preferences → Notifications for which due counts contribute to the badge
+preferences-notifications-badge-count-includes = Значок кількості містить
+preferences-notifications-settings-app-enable-notifications = Перейдіть у налаштування iOS, знайдіть секцію Anki та увімкніть повідомлення, значки та сповіщення.
+# Shown before iOS asks for notification permission, the first time Show Due Count Badge is turned on.
+preferences-notifications-badge-permission-explanation = Щоб показати кількість очікуваних пригадувань у значку додатку, iOS вимагає дозвіл на повідомлення. Anki не надсилатиме сповіщення без увімкненого "Сповіщати в зазначений час".
+# Shown when Show Due Count Badge is on but badges are turned off for Anki in the iOS Settings app.
+preferences-notifications-settings-app-enable-badges = Щоб показувати значок кількості очікуваних пригадувань, відкрийте "Параметри" у iOS, знайдіть Anki та увімкніть "Значки" під "Сповіщеннями".
+# Shown when Alert When Due is on but notifications are turned off for Anki in the iOS Settings app.
+preferences-notifications-settings-app-enable-alerts = Щоб отримати сповіщення для очікуваних карток, відкрийте "Параметри" у iOS, знайдіть Anki та увімкніть "Дозволити сповіщення".
 preferences-pen-size = Розмір пера
 preferences-question-side = Сторона питання
 preferences-remaining-count = Підрахунок Залишилось

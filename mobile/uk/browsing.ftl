@@ -35,8 +35,26 @@ browsing-edited-ago = змінено { $span } тому
 browsing-bulk-tag = Мітка
 # Browse select-mode bulk bar; change the deck of selected cards
 browsing-bulk-move = Перемістити
+# Browse select-mode More menu in Notes mode; suspends every card of each selected note
+browsing-suspend-all-cards = Призупинити всі картки
+# Browse select-mode More menu in Notes mode; unsuspends every suspended card of each selected note
+browsing-unsuspend-all-cards = Відновити призупинені картки
 # Confirmation pill after swipe/context-menu suspend (Undo is the pill action).
 browsing-card-suspended-undo = Картку призупинено
+# Message in the confirmation shown before deleting notes, in Browse and on the study screen. $count is the number of notes being deleted.
+browsing-delete-notes-confirm =
+    { $count ->
+        [one] Видалити { $count } нотатку та всі її картки?
+        [few] Видалити { $count } нотатки та всі їх картки?
+       *[many] Видалити { $count } нотаток та всі їх картки?
+    }
+# Follows "N cards buried." after Toggle Bury in Browse, when some selected cards were suspended and couldn't be buried. $count is the number of those suspended cards.
+browsing-suspended-cards-skipped =
+    { $count ->
+        [one] Пропущено { $count } призупинену картку.
+        [few] Пропущено { $count } призупинені картки.
+       *[many] Пропущено { $count } призупинених карток.
+    }
 # Shown under the zero-results title in Browse
 browsing-empty-no-match-subtitle = Видаліть фільтр вгорі або очистіть поле пошуку, щоб побачити усе
 # Shown under the empty-collection title in Browse

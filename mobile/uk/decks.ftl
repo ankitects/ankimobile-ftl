@@ -16,6 +16,15 @@ decks-download-link = Покликання для завантаження
 decks-export-collection = Експорт колекції
 decks-filtered-deck = Відфільтрована колода
 decks-import-from-itunes = Імпортувати з iTunes
+# Add/Export menu item. "Files" is the iOS Files app, where Anki's folder appears; this imports deck files placed there.
+decks-import-from-files = Імпортувати з Файлів
+# Message in the confirmation shown before deleting a deck. $name is the deck's name; $count is the number of cards in the deck, including its subdecks.
+decks-delete-deck-confirm =
+    { $count ->
+        [one] Видалити { $name } та її { $count } картку?
+        [few] Видалити { $name } та її { $count } картки?
+       *[many] Видалити { $name } та її { $count } карток?
+    }
 decks-invalid-deck-name = Неправильна назва колоди.
 decks-link-to-apkg-file-to-import = Покликання на файл .apkg для імпорту:
 decks-no-matches = Немає збігів
