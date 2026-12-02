@@ -71,6 +71,10 @@ preferences-notifications-badge-count-includes = بەلگە سانىنى ئۆز 
 preferences-notifications-settings-app-enable-notifications = iOS نىڭ تەڭشىكىگە يۆتكىلىپ، Anki نى تېپىپ، ئۇقتۇرۇش، تارتۇق ۋە ئەسكەرتىشنى قوزغىتىڭ.
 # Shown before iOS asks for notification permission, the first time Show Due Count Badge is turned on.
 preferences-notifications-badge-permission-explanation = ئەپ سىنبەلگىسىدە ۋاقتى توشىدىغان كارتا سانىنى كۆرسىتىشتە، iOS ئۇقتۇرۇش ئىجازىتىگە ئېھتىياجلىق. ۋاقتى توشقاندا ئاگاھلاندۇرۇش ئاچمىسىڭىز Anki ئەسكەرتىش يوللىمايدۇ.
+# Shown when Show Due Count Badge is on but badges are turned off for Anki in the iOS Settings app.
+preferences-notifications-settings-app-enable-badges = ۋاقتى توشقان كارتا سانى بەلگىسىنى كۆرسىتىشتە، iOS تەڭشەك ئەپنى ئېچىپ، Anki نى تېپىپ، ئاندىن ئۇقتۇرۇشنىڭ ئاستىدىن بەلگىنى ئېچىڭ.
+# Shown when Alert When Due is on but notifications are turned off for Anki in the iOS Settings app.
+preferences-notifications-settings-app-enable-alerts = كارتىنىڭ ۋاقتى توشقاندا ئەسكەرتىش تاپشۇرۇۋېلىشتا، iOS تەڭشەك ئەپنى ئېچىپ، Anki نى تېپىپ، ئاندىن ئۇقتۇرۇشقا يول قويۇشننى ئېچىڭ.
 preferences-pen-size = قەلەم توملۇقى
 preferences-question-side = سوئال تەرەپ
 preferences-remaining-count = قالغان كارتا سانى
