@@ -35,8 +35,24 @@ browsing-edited-ago = { $span } ئىلگىرى تەھرىرلەنگەن
 browsing-bulk-tag = بەلگە
 # Browse select-mode bulk bar; change the deck of selected cards
 browsing-bulk-move = يۆتكە
+# Browse select-mode More menu in Notes mode; suspends every card of each selected note
+browsing-suspend-all-cards = ھەممە كارتىنى كېچىكتۈر
+# Browse select-mode More menu in Notes mode; unsuspends every suspended card of each selected note
+browsing-unsuspend-all-cards = ھەممە كارتىنى كېچىكتۈرمە
 # Confirmation pill after swipe/context-menu suspend (Undo is the pill action).
 browsing-card-suspended-undo = كارتا كېچىكتۈرۈلدى
+# Message in the confirmation shown before deleting notes, in Browse and on the study screen. $count is the number of notes being deleted.
+browsing-delete-notes-confirm =
+    { $count ->
+        [one] { $count } خاتىرە ۋە ئۇنىڭ كارتىسىنىڭ ھەممىسىنى ئۆچۈرەمدۇ؟
+       *[other] { $count } خاتىرە ۋە ئۇنىڭ كارتىسىنىڭ ھەممىسىنى ئۆچۈرەمدۇ؟
+    }
+# Follows "N cards buried." after Toggle Bury in Browse, when some selected cards were suspended and couldn't be buried. $count is the number of those suspended cards.
+browsing-suspended-cards-skipped =
+    { $count ->
+        [one] { $count } كېچىكتۈرۈلگەن كارتىدىن ئاتلىدى.
+       *[other] { $count } كېچىكتۈرۈلگەن كارتىدىن ئاتلىدى.
+    }
 # Shown under the zero-results title in Browse
 browsing-empty-no-match-subtitle = ھەممىنى كۆرۈش ئۈچۈن ئۈستىدىكى سۈزگۈچنى چىقىرىۋېتىڭ ياكى ئىزدەشنى تازىلاڭ
 # Shown under the empty-collection title in Browse

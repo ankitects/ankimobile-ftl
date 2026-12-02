@@ -16,6 +16,14 @@ decks-download-link = چۈشۈرۈش ئۇلانمىسى
 decks-export-collection = توپلامنى چىقار
 decks-filtered-deck = سۈزۈلگەن دەستە
 decks-import-from-itunes = iTunes دىن ئەكىر
+# Add/Export menu item. "Files" is the iOS Files app, where Anki's folder appears; this imports deck files placed there.
+decks-import-from-files = ھۆججەتتىن ئەكىر
+# Message in the confirmation shown before deleting a deck. $name is the deck's name; $count is the number of cards in the deck, including its subdecks.
+decks-delete-deck-confirm =
+    { $count ->
+        [one] { $name } ۋە ئۇنىڭ { $count } كارتىسىنى ئۆچۈرەمدۇ؟
+       *[other] { $name } ۋە ئۇنىڭ { $count } كارتىسىنى ئۆچۈرەمدۇ؟
+    }
 decks-invalid-deck-name = ئىناۋەتسىز دەستە ئاتى.
 decks-link-to-apkg-file-to-import = ئەكىرىشتە .apkg ھۆججەتكە ئۇلايدۇ:
 decks-no-matches = ماس كېلىدىغىنى يوق
